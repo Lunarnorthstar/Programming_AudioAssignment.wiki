@@ -2,7 +2,7 @@
 Our assignment uses data from music to spawn dynamically changing obstacles. As the player you can move around the screen freely, push the obstacles, and shoot them. Our assignment works with almost any music, but we chose to use "Cloak and Revolver" by Steel Plus.
 
 ## What The Controls Are
-* Use the arrow keys move the ship 
+* Use the arrow keys move the player
 * Press space to shoot
 * Press P to pause and un-pause the music (which can be used to stop the obstacles from spawning.)
 
