@@ -1,7 +1,8 @@
-* I wrote the main wiki page
-* I chose the music (along with my partner)
-* I coded the obstacles, including their movement, color, size, and collision
-* I managed code clarity and comments
+My contributions included
+* Writing the main wiki page
+* Choosing the music (along with my partner)
+* Coding the obstacles, including their movement, color, size, and collision
+* Managing code clarity and comments
 * Concepts and ideas
 
 
