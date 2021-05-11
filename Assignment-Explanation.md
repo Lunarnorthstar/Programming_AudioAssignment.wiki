@@ -1,5 +1,5 @@
 ## What Our Assignment Does
-Our assignment uses data from the music to spawn dynamically changing obstacles. As the player you can move around the screen freely, push the obstacles, and shoot them.
+Our assignment uses data from music to spawn dynamically changing obstacles. As the player you can move around the screen freely, push the obstacles, and shoot them. Our assignment works with almost any music, but we chose to use "Cloak and Revolver" by Steel Plus.
 
 ## What The Controls Are
 * Use the arrow keys move the ship 
