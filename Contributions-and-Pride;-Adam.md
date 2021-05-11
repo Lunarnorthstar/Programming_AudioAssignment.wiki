@@ -1,2 +1,11 @@
 * I wrote the main wiki page
-* I coded the obstacles, including their movement and color
+* I chose the music (along with my partner)
+* I coded the obstacles, including their movement, color, size, and collision
+* I managed code clarity and comments
+* Concepts and ideas
+
+
+The first thing I did was create the main wiki page, putting a loose summary of the deciding process for the music. This was later updated as the project progressed. After long consideration of 20+ different music tracks, we put it to a vote and decided together which music we should use for the project. After the player was coded, I coded in the obstacles, implementing the semi-random spawn behavior, size fluctuations based on music intensity, and color fluctuations based on size. After shooting was properly implemented, I coded in the ability to destroy obstacles with bullets and push them out of the way by bumping into them.
+
+
+I am proud of the color effect. It wasn't an intentional effect, but because each obstacle is changed in the same way, but they never return to their original sizes, the obstacles all ended up slightly different sizes based on the intensity of the music during their lifetime, meaning if an obstacle spawned before a slight lull, it would be much smaller than others that spawned after it. This meant that each "group" of obstacles had its own size, and because of that they all had their own color, creating a rainbow-like effect.
