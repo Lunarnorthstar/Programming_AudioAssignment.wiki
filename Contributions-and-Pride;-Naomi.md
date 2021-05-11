@@ -1,1 +1,1 @@
-Initial commit and code setup
+My contributions included setting up the Github, creating the Initial commit and basic code setup, and coding the player. I also conceptualized the idea for the project. 
