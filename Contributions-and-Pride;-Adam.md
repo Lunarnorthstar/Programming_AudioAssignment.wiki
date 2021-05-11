@@ -3,6 +3,7 @@ My contributions included
 * Choosing the music (along with my partner)
 * Coding the obstacles, including their movement, color, size, and collision
 * Managing code clarity and comments
+* Implementing the background image
 * Concepts and ideas
 
 
